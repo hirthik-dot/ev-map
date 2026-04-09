@@ -1,0 +1,204 @@
+/* =====================================================
+   EV ChargeFind - Admin Panel Dark Theme
+   ===================================================== */
+
+:root {
+    --admin-bg: #0f1923;
+    --admin-card: #1a2636;
+    --admin-border: #2d3d50;
+    --admin-text: #e0e0e0;
+    --admin-accent: #ffc107;
+    --admin-sidebar: #0d1520;
+}
+
+/* Admin Body */
+.admin-body {
+    background: var(--admin-bg);
+    color: var(--admin-text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.admin-main {
+    min-height: calc(100vh - 120px);
+}
+
+/* Admin Login Page */
+.admin-login-page {
+    background: linear-gradient(135deg, #0a1628, #1a1a2e, #16213e);
+    min-height: 100vh;
+}
+
+.admin-login-card {
+    background: rgba(26, 38, 54, 0.95);
+    border: 1px solid var(--admin-border);
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Admin Navbar */
+.admin-navbar {
+    background: linear-gradient(135deg, #0d1520, #1a2636) !important;
+    border-bottom: 2px solid var(--admin-accent);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.admin-navbar .navbar-brand {
+    font-weight: 700;
+    color: var(--admin-accent) !important;
+}
+
+/* Cards */
+.admin-body .card {
+    background: var(--admin-card);
+    border: 1px solid var(--admin-border);
+    border-radius: 12px;
+    color: var(--admin-text);
+}
+
+.admin-body .card-header {
+    background: rgba(255, 193, 7, 0.08);
+    border-bottom: 1px solid var(--admin-border);
+    color: var(--admin-text);
+}
+
+/* Stat Cards */
+.admin-stat-card {
+    border: none !important;
+    border-radius: 12px !important;
+    transition: transform 0.3s ease;
+}
+
+.admin-stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-stations {
+    background: linear-gradient(135deg, #1a472a, #2e7d32) !important;
+    border-left: 4px solid #4caf50 !important;
+}
+
+.stat-users {
+    background: linear-gradient(135deg, #0d47a1, #1565c0) !important;
+    border-left: 4px solid #42a5f5 !important;
+}
+
+.stat-bookings {
+    background: linear-gradient(135deg, #e65100, #ef6c00) !important;
+    border-left: 4px solid #ffa726 !important;
+}
+
+.stat-slots {
+    background: linear-gradient(135deg, #4a148c, #6a1b9a) !important;
+    border-left: 4px solid #ab47bc !important;
+}
+
+.admin-stat-card h2 {
+    color: white;
+    font-weight: 700;
+}
+
+.admin-stat-card h6 {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Tables */
+.admin-body .table-dark {
+    --bs-table-bg: var(--admin-card);
+    --bs-table-border-color: var(--admin-border);
+    color: var(--admin-text);
+}
+
+.admin-body .table-dark thead {
+    background: rgba(255, 193, 7, 0.1);
+}
+
+.admin-body .table th {
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--admin-accent);
+}
+
+.admin-body .table-hover tbody tr:hover {
+    background: rgba(255, 193, 7, 0.05);
+}
+
+/* Forms */
+.admin-body .form-control:focus,
+.admin-body .form-select:focus {
+    border-color: var(--admin-accent);
+    box-shadow: 0 0 0 0.2rem rgba(255, 193, 7, 0.15);
+}
+
+/* Buttons */
+.admin-body .btn-warning {
+    background: linear-gradient(135deg, #f57c00, #ffc107);
+    border: none;
+    color: #000;
+    font-weight: 600;
+}
+
+.admin-body .btn-warning:hover {
+    background: linear-gradient(135deg, #e65100, #f57c00);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+}
+
+/* Footer */
+.admin-footer {
+    background: var(--admin-sidebar);
+    border-top: 1px solid var(--admin-border);
+    color: #6c757d;
+    padding: 15px 0;
+}
+
+/* Alerts */
+.admin-body .alert {
+    border-radius: 10px;
+    border: none;
+}
+
+/* Badges */
+.admin-body .badge {
+    font-weight: 500;
+    padding: 6px 10px;
+}
+
+/* Map in admin */
+.admin-body #adminMap,
+.admin-body #editMap {
+    border-radius: 0;
+}
+
+/* Scrollbar */
+.admin-body ::-webkit-scrollbar {
+    width: 8px;
+}
+
+.admin-body ::-webkit-scrollbar-track {
+    background: var(--admin-bg);
+}
+
+.admin-body ::-webkit-scrollbar-thumb {
+    background: var(--admin-border);
+    border-radius: 4px;
+}
+
+.admin-body ::-webkit-scrollbar-thumb:hover {
+    background: var(--admin-accent);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-login-card {
+        padding: 25px;
+    }
+
+    .admin-body #adminMap,
+    .admin-body #editMap {
+        height: 300px !important;
+    }
+}
